@@ -50,8 +50,10 @@ Open the `config.json` file in a text editor to modify the bot's settings. Here'
 - `chat.delay`: The delay (in seconds) between each chat message sent by the bot when spamming is enabled.
 - `chat.messages`: An array of messages that the bot can send when spamming is enabled.
 - `webhookUrl`: The URL of a Discord webhook that the bot can send messages to.
-### Make sure you follow the JSON format inorder for it to be used without any errors.
-Example Edit:
+
+_**Make sure you follow the JSON format inorder for it to be used without any errors.**_
+
+### Example Edit:
 ```json
 {
  "ip": "8b8t.me",
